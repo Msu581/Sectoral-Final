@@ -26,7 +26,13 @@ const CONFIG = {
   CREDENTIALS: [
     { id: "SuperAdmin123", password: "Medhavi@1238", display: "SuperAdmin123" },
     { id: "mahi", password: "Medhavi@128", display: "Mahi" },
-    { id: "shubham", password: "Medhavi@128", display: "Shubham" }
+    { id: "shubham", password: "Medhavi@128", display: "Shubham" },
+    { id: "Riddhi", password: "Medhavi@128", display: "Riddhi" },
+    { id: "Shahnawaz", password: "Medhavi@128", display: "Shahnawaz" },
+    { id: "Sohraab", password: "Medhavi@128", display: "Sohraab" },
+     
+     
+     
     // add more team members here, same shape:
     // { id: "Exam02", password: "change-me", display: "Exam02" }
   ],
